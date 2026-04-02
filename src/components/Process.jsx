@@ -21,7 +21,7 @@ const Process = () => {
   ];
 
   return (
-    <section className="process container section" id="about">
+    <section className="process container section" id="process">
       <div className="process-header animate">
         <span className="process-subtitle">How it works</span>
         <h2 className="process-title">Our Process</h2>

@@ -1,0 +1,24 @@
+import React from 'react';
+import Header from '../components/Header';
+import Hero from '../components/Hero';
+import Process from '../components/Process';
+import Portfolio from '../components/Portfolio';
+import FAQ from '../components/FAQ';
+import Footer from '../components/Footer';
+
+const Home = () => {
+  return (
+    <>
+      <Header />
+      <main>
+        <Hero />
+        <Process />
+        <Portfolio />
+        <FAQ />
+      </main>
+      <Footer />
+    </>
+  );
+};
+
+export default Home;
