@@ -1,0 +1,35 @@
+.footer {
+  text-align: center;
+  padding: 60px 0;
+  position: relative;
+  z-index: 10;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 24px;
+}
+
+.footer-links a {
+  font-weight: 500;
+  transition: opacity 0.2s ease;
+}
+
+.footer-links a:hover {
+  opacity: 0.7;
+}
+
+.footer-copyright {
+  font-size: 0.95rem;
+  opacity: 0.8;
+}
+
+@media (max-width: 600px) {
+  .footer-links {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}

@@ -1,0 +1,160 @@
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 70vh;
+  position: relative;
+  z-index: 10;
+  gap: 50px;
+}
+
+.hero-content {
+  flex: 1;
+  max-width: 600px;
+}
+
+.hero-title {
+  font-size: 5rem;
+  font-weight: 700;
+  letter-spacing: -2px;
+  margin-bottom: 24px;
+}
+
+.hero-tagline {
+  font-size: 1.3rem;
+  font-weight: 400;
+  margin-bottom: 40px;
+  line-height: 1.5;
+  color: var(--color-text);
+  opacity: 0.9;
+}
+
+.hero-portraits {
+  flex: 1;
+  position: relative;
+  height: 550px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.portrait-card {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  transition: transform 0.3s ease;
+}
+
+.portrait-card:hover {
+  transform: translateY(-5px);
+}
+
+.portrait-rupesh {
+  top: -20px;
+  right: 250px;
+  z-index: 2;
+}
+
+.portrait-rajveer {
+  bottom: -40px;
+  right: 10px;
+  z-index: 3;
+}
+
+.portrait-backdrop {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.backdrop-rupesh {
+  width: 250px;
+  height: 250px;
+  border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+  background-color: #A3BD85;
+}
+
+.backdrop-rajveer {
+  width: 280px;
+  height: 280px;
+  border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+  background-color: #B4CC9A;
+}
+
+.portrait-img {
+  object-fit: contain;
+  object-position: bottom center;
+  display: block;
+}
+
+.rupesh-img {
+  height: 85%;
+  width: auto;
+  margin-bottom: -15px; /* fine adjustments to anchor properly */
+}
+
+.rajveer-img {
+  height: 80%;
+  width: auto;
+  margin-bottom: 0px;
+}
+
+.portrait-label {
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+@media (max-width: 992px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding-top: 50px;
+  }
+  
+  .hero-content {
+    margin: 0 auto;
+  }
+  
+  .hero-portraits {
+    width: 100%;
+    margin-top: 50px;
+  }
+  
+  .portrait-rupesh {
+    right: auto;
+    left: 10%;
+  }
+  
+  .portrait-rajveer {
+    right: 10%;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-title {
+    font-size: 3.5rem;
+  }
+  
+  .backdrop-rupesh {
+    width: 200px;
+    height: 200px;
+  }
+  
+  .backdrop-rajveer {
+    width: 220px;
+    height: 220px;
+  }
+  
+  .portrait-rupesh {
+    left: 0;
+  }
+  
+  .portrait-rajveer {
+    right: 0;
+  }
+}
